@@ -111,7 +111,7 @@ export const WelcomeGuideModal = () => {
         {/* Content Body */}
         <div style={{ padding: '1.25rem 1.5rem', maxHeight: '380px', overflowY: 'auto' }}>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
-            
+
             <div style={{ display: 'flex', gap: '0.75rem', alignItems: 'flex-start' }}>
               <div style={{ background: '#eff6ff', color: '#2563eb', padding: '0.5rem', borderRadius: '8px' }}>
                 <Building2 size={20} />
@@ -119,8 +119,8 @@ export const WelcomeGuideModal = () => {
               <div>
                 <h4 style={{ margin: 0, fontSize: '0.92rem', color: '#0f172a', fontWeight: 600 }}>1. Site Management</h4>
                 <p style={{ margin: 0, fontSize: '0.8rem', color: '#64748b', marginTop: '2px' }}>
-                  {user.role === 'supervisor' 
-                    ? 'View assigned construction site details, daily work logs, and site progress.' 
+                  {user.role === 'supervisor'
+                    ? 'View assigned construction site details, daily work logs, and site progress.'
                     : 'Manage construction sites, assign supervisors/admins, and set payment phases.'}
                 </p>
               </div>
